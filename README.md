@@ -10,7 +10,7 @@ While this project focuses on sports, the same relational database and query ski
 - Monitoring key KPIs for different business units.  
 - Creating structured, queryable data environments to power dashboards and business intelligence tools.  
 
-By structuring and analyzing this NWSL dataset, the project demonstrates the ability to design normalized databases, enforce relationships with foreign keys, and extract insights through advanced SQL queries — skills that are directly transferable to corporate data management and reporting.
+By structuring and analyzing this NWSL dataset, the project demonstrates my ability to design databases, enforce relationships with foreign keys, and extract insights through advanced SQL queries — skills that are directly transferable to business data management and reporting.
 
 ## Tech Stack  
 - **SQL** (MySQL syntax) – for database creation, data insertion, and querying.  
